@@ -1,11 +1,11 @@
 # Password Strength Analyzer
 This Python tool checks how strong a password is and suggests stronger ones.
 ## Features
--checks length of the password,uppercase,lowercase,numnbers(digits),special characters.
--detects common words,patterns,etc..,
--gives a score according to the password and and also the strength of the password.
--also suggest a strong password if a someone writea a weak passwword.
--Shows a salted hash of the password.
+- checks length of the password,uppercase,lowercase,numnbers(digits),special characters.
+- detects common words,patterns,etc..,
+- gives a score according to the password and and also the strength of the password.
+- also suggest a strong password if a someone writea a weak passwword.
+- Shows a salted hash of the password.
 # how to run
 python my_analyzer.py
 # What I learned
@@ -13,4 +13,4 @@ python my_analyzer.py
 -what makes a passwpord strong.
 -what hasing and salt means.
 # AI help
-yeah i used ai to learn the concepts what you exactly want or excepting from me to build according to the company needs and then i created this task and uses ai to fix errors that's it  
+i used ai to learn the concepts what you exactly want or expecting from me to build and according to the company needs i created this task and uses ai to fix errors and found a errors.
